@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Первая версия проекта макросов, талантов и гайдов для WoW 3.3.5. Более новая редакция — [v2](https://github.com/Genocide12/wow-335-macros-v2); исходные материалы сохранены для совместимости.
+
+**EN.** Original WoW 3.3.5 macro, talent and guide project. See the newer [v2 edition](https://github.com/Genocide12/wow-335-macros-v2); original materials are retained for compatibility.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/wow-335-macros) · [Открыть / Open](https://genocide12.github.io/wow-335-macros/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 <div align="center">
 
 <img src="docs/assets/banner.png" alt="WoW 3.3.5 · Умные макросы воина — баннер сайта">
